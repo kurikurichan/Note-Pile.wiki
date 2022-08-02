@@ -3,7 +3,7 @@
 ## Users
 
 ### Splash Page
-- As a site visitor or a registered user, I want to land on an exciting splash page that shows me exactly what the site is about, and has clear buttons that I can follow to log in or sign up
+- As a site visitor or a registered user, I want to land on an stylish splash page that shows me exactly what the site is about, and has clear buttons that I can follow to log in or sign up
   - So that I can understand the site's purpose
   - So that I can easily make an account if I want to 
   - So that I can sign in
@@ -11,7 +11,7 @@
   - So that I can log in 
 
 **Acceptance Criteria**
-* Page should be exciting enough to make someone want to use it
+* Page should be clear enough to make someone understand the site and want to use it 
 * Page should clearly show the purpose of the site
 * Log in and signup buttons should be easily accessible
 
@@ -64,5 +64,43 @@
     - I can log out of my account and be redirected to a login page.
 
 **Acceptance Criteria**
-* Logout button should be in the gear dropdown (on discord it's on the bottom left and drops "up")
+* Logout button should be in a user dropdown menu (in Evernote it's on the top left)
 * Upon logout, redirect to splash page
+
+## Notebooks
+- As a logged in and authorized user, I would like to have a home page where I can see my notebooks.
+  - So that I may easily access their functionality
+  - So that I may select whichever one I want by their title
+- I want to be able to change the name of the notebook. If I delete the notebook, I would like a notification to stop me from deleting it if I did not intend to 
+
+**Acceptance Criteria**
+- Notebooks should have full CRUD
+- Deletion should have a notification 
+- Notebooks should show in the home view in a dropdown 
+- Clicking a notebook leads to that notebook's page
+
+
+## Pages
+- As a logged in and authorized user, I would like to see the pages of my notebooks when viewing that notebook
+  - So that I may access the different pages and input data into them.
+- I want to be able to change any pages in my notebook, and be able to delete them.
+- Upon deletion, they should go to the trash, so that if I deleted them by accident, I can get them back. 
+- I would also like to be able to do whatever i want into these pages- for example, have a to do list ability with checkmarks.
+
+**Acceptance Criteria**
+- Pages show when clicking on a notebook
+- Pages should render in a list, showing their title and short excerpt of text from them
+- Pages should be easy and dynamic to edit
+- Upon deletion, pages go to the trash, where they can then be permanently deleted
+- BONUS: We want search so we can search our pages in each notebook
+- BONUS: We want the ability to make a to-do list
+
+## Scratches
+- As a logged in and authorized user, I would like a little scratch pad to appear on my home page, that I can put a quick note in.
+  - So I may have easy and quick to access notes
+- The little scratch pad is always there and I cannot delete it, only change what is on the inside
+
+**Acceptance Criteria**
+- Scratch cannot be deleted
+- Only does read & update
+
