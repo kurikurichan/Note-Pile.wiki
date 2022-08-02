@@ -4,9 +4,9 @@ Note Pile is an app in development where you can keep a digital pile of notebook
 
 It is based on the popular app Evernote!
 
-#MVP Feature List
+# MVP Feature List
 
-##1. New account creation, log in, log out, and guest/demo login
+## 1. New account creation, log in, log out, and guest/demo login
 
     Users can sign up, log in, and log out.
     Users can use a demo login to try the site.
