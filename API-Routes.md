@@ -8,10 +8,13 @@
 
 ## Pages
 * GET /api/pages/:notebookId - read all pages of a notebook (not trash ones)
-* GET/api/pages/trash - get all pages in trash 
 * POST /api/pages/:notebookId - create a new page
-* PUT /api/pages/:notebookId/:pageId - update page contents
+* PUT /api/pages/:pageId - update page contents
 * DELETE /api/pages/:notebookId/:pageId - delete page
+
+## Trash
+* GET/api/pages/trash - get all pages in trash 
+* PUT /api/pages/trash/:pageId - put page in trash 
 
 ## Scratches
 * GET /api/:userId/scratches - Get the scratch pad
