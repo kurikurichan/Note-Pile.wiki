@@ -17,7 +17,6 @@
 * PUT /api/pages/trash/:pageId - put page in trash 
 
 ## Scratches
-* GET /api/:userId/scratches - Get the scratch pad
-* POST /api/:userId/:scratchId - create scratch pad (note- this only happens on user creation)
-* PUT /api/:userId/:scratchId - update scratch pad contents
+* GET /api/scratches/:userId - Get the scratch pad
+* PUT /api/scratches/:scratchId/:userId - update scratch pad contents
 
