@@ -10,7 +10,7 @@
 * GET /api/pages/:notebookId - read all pages of a notebook (not trash ones)
 * POST /api/pages/:notebookId - create a new page
 * PUT /api/pages/:pageId - update page contents
-* DELETE /api/pages/:notebookId/:pageId - delete page
+* DELETE /api/pages/:userId/:pageId - delete page
 
 ## Trash
 * GET/api/pages/trash - get all pages in trash 
