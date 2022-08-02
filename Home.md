@@ -15,23 +15,23 @@ It is based on the popular app Evernote!
     Logged in users are directed to their profile page which displays their characters.
     Logged out users are directed to a page displaying several recent character posts.
 
-##2. Hosting on Heroku
+## 2. Hosting on Heroku
 
-##3. Notebooks
+## 3. Notebooks
 
     Logged in users can view their notebooks
     Logged in users can create a new notebook
     Logged in users can edit their notebooks' title
     Logged in users can delete a notebook
 
-##4. Pages
+## 4. Pages
 
     Logged in users can view their notebooks' pages
     Logged in users can create new pages
     Logged in users can edit pages in their notebook 
     Logged in users can delete a page (puts it in their trash)
 
-##6. Production README
+## 6. Production README
 
     Brief explanation of what the app is and does.
     How to start development environment
@@ -42,6 +42,6 @@ It is based on the popular app Evernote!
     Discussion of both challenges faced and the way the team solved them
     Code snippets to highlight the best code
 
-##7. Bonus Features
+## 7. Bonus Features
 
    Pages have a rich text editor, AWS for profile pictures & uploaded photos to pages, trash can for deleted pages
