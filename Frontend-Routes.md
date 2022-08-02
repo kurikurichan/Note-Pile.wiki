@@ -13,7 +13,4 @@
 ## View a notebook page
 * /:notebookId/:pageId
 
-## Friends Page
-* /friends
-
 
