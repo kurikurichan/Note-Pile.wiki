@@ -4,7 +4,7 @@
 * GET /api/notebooks/ - read all notebooks
 * POST /api/notebooks - make a new notebook
 * PUT /api/notebooks/:notebookId - update a notebook title
-* DELETE /api/notebooks/:notebookId - delete single notebook
+* DELETE /api/notebooks/:userId/:notebookId - delete single notebook
 
 ## Pages
 * GET /api/pages/:notebookId - read all pages of a notebook (not trash ones)
