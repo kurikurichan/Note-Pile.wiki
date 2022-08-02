@@ -1,1 +1,19 @@
-F
+## Splash
+* /
+
+## User home
+* /home
+
+## User profile
+* /my-profile
+
+## View a notebook
+* /:notebookId
+
+## View a notebook page
+* /:notebookId/:pageId
+
+## Friends Page
+* /friends
+
+
