@@ -2,7 +2,7 @@
 
 ## Notebooks
 * GET /api/notebooks/:userId - read all notebooks for user
-* POST /api/notebooks/:userId - make a new notebook
+* POST /api/notebooks/ - make a new notebook
 * PUT /api/notebooks/:notebookId - update a notebook title
 * DELETE /api/notebooks/:userId/:notebookId - delete single notebook
 
