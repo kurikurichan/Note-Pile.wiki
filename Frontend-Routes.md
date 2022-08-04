@@ -13,4 +13,7 @@
 ## View a notebook page
 * /:notebookId/:pageId
 
+## View all notebooks
+* /notebooks
+
 
