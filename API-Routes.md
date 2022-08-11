@@ -7,6 +7,7 @@
 * DELETE /api/notebooks/:userId/:notebookId - delete single notebook
 
 ## Pages
+* GET /api/pages/:userId/ - read all of a user's pages (not trash ones) - for search
 * GET /api/pages/:userId/notebookId - read all pages of a notebook (not trash ones)
 * POST /api/pages/:notebookId - create a new page
 * PUT /api/pages/:pageId - update page contents
