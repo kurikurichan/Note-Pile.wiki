@@ -95,6 +95,19 @@
 - BONUS: We want search so we can search our pages in each notebook
 - BONUS: We want the ability to make a to-do list
 
+
+## Trash
+- As a logged in and authorized user, I would like my deleted notes to be stored somewhere in case I need them again.
+  - Just in case I deleted something I still need
+- I would like to be able to retrieve my notes from the trash if needed
+- I would like to be able to empty my trash when it gets too full 
+
+**Acceptance Criteria**
+- Trash should be able to be emptied (permanently delete all of those trashed pages)
+- Trash notes can be restored to their notebooks
+- A registered user can only have access to their own pages
+- Only does read & update
+
 ## Scratches
 - As a logged in and authorized user, I would like a little scratch pad to appear on my home page, that I can put a quick note in.
   - So I may have easy and quick to access notes
