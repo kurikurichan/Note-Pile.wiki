@@ -31,6 +31,12 @@ It is based on the popular app Evernote!
     Logged in users can edit pages in their notebook 
     Logged in users can delete a page (puts it in their trash)
 
+## 5. Trash
+
+    Logged in users can view their trash 
+    Logged in users can restore pages from their trash to their notebooks
+    Logged in users can delete their trash 
+
 ## 6. Production README
 
     Brief explanation of what the app is and does.
@@ -44,4 +50,4 @@ It is based on the popular app Evernote!
 
 ## 7. Bonus Features
 
-   Pages have a rich text editor, AWS for profile pictures & uploaded photos to pages, trash can for deleted pages
+   Pages have a rich text editor, AWS for profile pictures & uploaded photos to pages
