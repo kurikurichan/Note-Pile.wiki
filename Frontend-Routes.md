@@ -16,4 +16,7 @@
 ## View all notebooks
 * /notebooks
 
+## View trash can
+* /trash
+
 
