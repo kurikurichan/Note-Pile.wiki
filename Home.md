@@ -37,7 +37,17 @@ It is based on the popular app Evernote!
     Logged in users can restore pages from their trash to their notebooks
     Logged in users can delete their trash 
 
-## 6. Production README
+## 6. Search
+
+    Logged in users can search their page titles
+    Logged in users can click a page title and be redirected to that page
+
+## 7. Scratch pad
+
+    Logged in users can view their scratch pad
+    Logged in users can edit their scratch pad
+
+## 8. Production README
 
     Brief explanation of what the app is and does.
     How to start development environment
@@ -48,6 +58,6 @@ It is based on the popular app Evernote!
     Discussion of both challenges faced and the way the team solved them
     Code snippets to highlight the best code
 
-## 7. Bonus Features
+## 9. Bonus Features
 
    Pages have a rich text editor, AWS for profile pictures & uploaded photos to pages
