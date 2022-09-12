@@ -42,7 +42,7 @@ It is based on the popular app Evernote!
     Logged in users can search their page titles
     Logged in users can click a page title and be redirected to that page
 
-## 7. Scratch pad
+## 7. Scratch pad - Note - Scratch pad is temporarily unavailable while I revamp- do not count as part of project
 
     Logged in users can view their scratch pad
     Logged in users can edit their scratch pad
